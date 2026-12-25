@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 920 220" role="img" aria-labelledby="title desc">
+  <title id="title">Professor Michael Technologies</title><desc id="desc">PMT monogram with the slogan Ideas into Intelligent Products.</desc>
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#4338ca"/><stop offset=".55" stop-color="#2563eb"/><stop offset="1" stop-color="#0891b2"/></linearGradient></defs>
+  <rect x="8" y="8" width="204" height="204" rx="48" fill="#f5f8ff" stroke="#dbeafe" stroke-width="3"/>
+  <path d="M47 154V65h43c30 0 47 15 47 41s-17 41-47 41H75v7H47zm28-31h15c12 0 19-6 19-17s-7-17-19-17H75v34z" fill="url(#g)"/>
+  <path d="M143 154V65h30l23 38 23-38h30v89h-28v-46l-25 39-25-39v46z" fill="#172554" transform="translate(-8 0)"/>
+  <path d="M43 48c39-34 112-42 157-6" fill="none" stroke="#06b6d4" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="201" cy="41" r="7" fill="#06b6d4"/>
+  <text x="250" y="92" fill="#172554" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="800" letter-spacing="1">PROFESSOR MICHAEL</text>
+  <text x="250" y="145" fill="#2563eb" font-family="Arial,Helvetica,sans-serif" font-size="43" font-weight="800" letter-spacing="5">TECHNOLOGIES</text>
+  <path d="M251 166h70" stroke="#06b6d4" stroke-width="4" stroke-linecap="round"/>
+  <text x="338" y="174" fill="#64748b" font-family="Arial,Helvetica,sans-serif" font-size="20" font-weight="600" letter-spacing=".3">Ideas into Intelligent Products.</text>
+</svg>
